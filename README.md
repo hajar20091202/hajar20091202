@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Hajar! 👋
 
-<!--
-**hajar20091202/hajar20091202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Aspiring AI Engineer passionate about building intelligent applications and exploring modern AI technologies.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Python
+- AI Engineering
+- Claude API
+- MCP (Model Context Protocol)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🏆 Certifications
+- ✅ Claude 101
+- ✅ Claude Code 101
+- ✅ Claude Code in Action
+- ✅ Claude Platform 101
+- ✅ Building with the Claude API
+- ✅ Introduction to Claude Cowork
+- ✅ Introduction to Model Context Protocol
+- ✅ AI Fluency: Framework & Foundations
+- ✅ AI Fluency for Students
+- ✅ AI Fluency for Educators
+
+## 🎯 Goals for 2026
+- Build AI-powered applications
+- Contribute to open-source projects
+- Create a strong AI portfolio
+- Keep learning every day
+
+## 📫 Connect with me
+GitHub: https://github.com/hajar20091202
+
+⭐ Thanks for visiting my profile!
