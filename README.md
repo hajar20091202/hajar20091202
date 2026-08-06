@@ -19,7 +19,7 @@
 ---
 
 ## 🏆 Certifications
-
+### 🤖 Anthropic
 - ✅ Claude 101
 - ✅ Claude Code 101
 - ✅ Claude Code in Action
@@ -31,6 +31,13 @@
 - ✅ AI Fluency for Students
 - ✅ AI Fluency for Educators
 - ✅ AI Fluency for PK-12 Educators
+
+### 💚 OpenAI
+- ✅ AI Foundations
+- ✅ Applied AI Foundations
+
+### 🇦🇪 Dubai AI
+- ✅ One Million Prompters Program
 
 ---
 
